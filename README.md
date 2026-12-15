@@ -2,6 +2,8 @@
 
 A responsive three-card pricing component built with HTML and CSS.
 
+**Live site:** [https://tinapaaay.github.io/Pricing-Cards/](https://tinapaaay.github.io/Pricing-Cards/)
+
 This project displays Basic, Pro, and Business subscription plans. The Pro plan is highlighted as the recommended option, while all cards keep their buttons aligned at the bottom.
 
 ## Features
